@@ -1,0 +1,2 @@
+# local-printering-from-pc
+PRINTING FOR ALL THE LOCAL USER TO PRINTER CONNECT PC
